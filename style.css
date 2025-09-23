@@ -2,16 +2,27 @@ body {
   background-color: #f9f9f9;
   color: #333;
   line-height: 1.6;
-  font-family:Arial, Helvetica, sans-serif;
+  font-family: Arial, Helvetica, sans-serif;
   margin: 0%;
   padding: 0%;
 }
+        
 
+.material-symbols-outlined {
+  vertical-align: middle;
+  font-size: 1.2em;
+  font-variation-settings:
+    'FILL' 0,
+    'wght' 400,
+    'GRAD' 0,
+    'opsz' 24
+}
 
 header {
   background-color: #4CAF50;
   padding: 15px 0;
 }
+
 
 .box {
   display: flex;
@@ -24,6 +35,30 @@ header {
   max-width: 250px;
 }
 
+.produit img:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s;
+}
+
+.produitimage {
+  object-fit: cover;
+}
+
+
+#submit:hover {
+  background-color: #45a049;
+  transform: scale(1.05);
+  transition: transform 0.3s, background-color 0.3s;
+}
+
+.footer {
+  background-color: #4CAF50;
+  text-align: center;
+  padding: 50px;
+
+
+}
+
 .produit h3 {
   margin: 10px 0 5px;
   font-size: 1.2em;
@@ -31,7 +66,7 @@ header {
 
 .produit p {
   font-weight: bold;
-  color: #2c7a00; 
+  color: #2c7a00;
 }
 
 .box img {
@@ -64,12 +99,17 @@ header {
 }
 
 .menu a:hover {
-  color: #000000;
+  color: #4d4d4d;
 }
 
 .logo {
   height: 40px;
-  
+
+}
+
+.logo:hover {
+  transform: scale(1.1);
+  transition: transform 0.3s;
 }
 
 
@@ -102,7 +142,7 @@ ul {
 
 form {
   background: #fff;
-   border-radius: 10px;
+  border-radius: 10px;
   padding: 35px;
   box-shadow: #333 0px 0px 10px;
 }
@@ -129,3 +169,40 @@ form input[type="text"] {
   border-radius: 4px;
   cursor: pointer;
 }
+
+.navbar-light .nav-link:hover {
+  background-color: #45a049;
+  transform: scale(1.05);
+  transition: all 0.3s ease;
+}
+
+.nav-item {
+  margin-right: 20px;
+}
+
+.navbar-light .nav-link {
+  font-size: 1.1rem;
+  text-decoration: none;
+}
+
+.s-a-propos, .commentcamarche {
+  background-color: rgba(200, 200, 200, 0.2);
+  padding: 30px;
+  border-radius: 10px;
+  margin-bottom: 40px;
+}
+
+.s-a-propos h2, .s-menu h2, .commentcamarche h2 {
+  color: #4CAF50;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  text-align: center; 
+}
+
+.s-a-propos p, .s-menu p, .commentcamarche p {
+  color: #333; 
+  font-size: 1.1rem;
+  line-height: 1.6; 
+  text-align: center;
+}
+

@@ -8,91 +8,186 @@
     <meta charset="utf-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <title>Eco Eats</title>
+    <link rel="icon" type="image/png" href="images/logo.PNG" />
     <meta name="description" content="" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
     <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
   </head>
 
   <body>
-    <header>
-      <section class="bar">
-        <ul class="menu">
-          <li><a href="#a-propos">À propos</a></li>
-          <li><a href="#menu">Menu</a></li>
-          <li><a href="#ccm">Comment ça marche</a></li>
-          <img src="images/logo.PNG" alt="logo eco eats" class="logo" />
-        </ul>
-      </section>
+    <header class="bg-success py-3">
+      <div class="container">
+        <div class="d-flex justify-content-between align-items-center">
+          <div class="logo-container">
+            <a href="index.html">
+              <img
+                src="images/logo.PNG"
+                alt="logo eco eats"
+                class="logo"
+                height="50"
+              />
+            </a>
+          </div>
+
+          <nav>
+            <ul class="navbar navbar-expand-lg navbar-light p-0 m-0">
+              <li class="nav-item">
+                <a
+                  class="nav-link text-white px-4 py-2 rounded"
+                  href="#a-propos"
+                  >À propos</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-white px-4 py-2 rounded" href="#menu"
+                  >Menu</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-white px-4 py-2 rounded" href="#ccm"
+                  >Comment ça marche</a
+                >
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
     </header>
 
     <main>
       <section class="contener">
-        <section class="s-a-propos">
-          <h2>A propos</h2>
-          <p>
+        <section class="s-a-propos" id="a-propos">
+          <h2 class="text-decoration-underline">À propos</h2>
+          <p class="text-tertiary">
             Eco Eats est un service de livraison de repas à vélo, mettant en
             avant des plats sains et savoureux.
           </p>
         </section>
-        <section class="commentcamarche">
-          <h2>Comment ça marche ?</h2>
-          <p>Tu payes, ont te livre en vélo</p>
+        <section class="commentcamarche" id="ccm">
+          <h2 class="text-decoration-underline">Comment ça marche ?</h2>
+          <p class="text-tertiary">Tu payes, ont te livre en vélo.</p>
         </section>
       </section>
 
-      <section class="s-menu">
-        <h2>Menu</h2>
+      <section class="s-menu" id="menu">
+        <h2 class="text-decoration-underline">Menu</h2>
       </section>
+
+      <div class="container text-center">
+        <div class="row">
+          <div class="col-sm-4">
+            <div class="p-3 border bg-light">1</div>
+          </div>
+          <div class="col-sm-4">
+            <div class="p-3 border bg-light">2</div>
+          </div>
+          <div class="col-sm-4">
+            <div class="p-3 border bg-light">3</div>
+          </div>
+        </div>
+      </div>
 
       <section class="box">
-        <section class="produit">
-          <img
-            src="images/couscous-royal-poulet-merguez-2023.jpg"
-            alt="image couscous"
-            width="250"
-          />
-          <h3>Couscous Royal</h3>
-          <p>12,90 €</p>
-        </section>
+        <div class="produit">
+          <div class="card border-light rounded shadow-sm h-100">
+            <img
+              src="images/couscous-royal-poulet-merguez-2023.jpg"
+              alt="image couscous"
+              class="card-img-top rounded-top img-fluid h-75"
+            />
+            <div class="card-body text-center">
+              <strong class="badge text-bg-danger">Best Seller</strong>
+              <h3 class="card-title">Couscous Royal</h3>
+              <p class="card-text">
+                <strong>12,00 €</strong>
+                <del class="text-danger">14,00 €</del>
+              </p>
+            </div>
+          </div>
+        </div>
 
-        <section class="produit">
-          <img
-            src="images/i146583-tacos-poulet-curry.jpeg"
-            alt="image tacos"
-            width="250"
-          />
-          <h3>Tacos Poulet Curry</h3>
-          <p>9,50 €</p>
-        </section>
+        <div class="produit">
+          <div class="card border-light rounded shadow-sm h-100">
+            <img
+              src="images/i146583-tacos-poulet-curry.jpeg"
+              alt="image tacos"
+              class="card-img-top rounded-top img-fluid h-75"
+            />
+            <div class="card-body text-center">
+              <h3 class="card-title">Tacos Poulet Curry</h3>
+              <p class="card-text">
+                <strong>7,00 €</strong>
+                <del class="text-danger">8,50 €</del>
+              </p>
+            </div>
+          </div>
+        </div>
 
-        <section class="produit">
-          <img
-            src="images/Headerbild_Rezepte.webp"
-            alt="image raclette"
-            width="250"
-          />
-          <h3>Raclette Savoyarde</h3>
-          <p>14,00 €</p>
-        </section>
+        <div class="produit">
+          <div class="card border-light rounded shadow-sm h-100">
+            <img
+              src="images/Headerbild_Rezepte.webp"
+              alt="image raclette"
+              class="card-img-top rounded-top img-fluid h-75"
+            />
+            <div class="card-body text-center">
+              <h3 class="card-title">Raclette Savoyarde</h3>
+              <p class="card-text">
+                <strong>14,00 €</strong>
+                <del class="text-danger">18,00 €</del>
+              </p>
+            </div>
+          </div>
+        </div>
       </section>
 
-      <form action="" method="get" name="formulaire">
-        <label for="name">Nom</label>
-        <input type="text" name="name" class="input" />
-        <label for="firstname">Prénom</label>
-        <input type="text" name="firstname" class="input" />
-        <label for="message">Message</label>
-        <input type="text" name="message" class="input" />
-        <input type="submit" id="submit" />
-      </form>
+      <h2 class="text-decoration-underline">Formulaire de Contact</h2>
 
-      <footer>
-        <p><a href="#mentions-legales">Mentions Légales</a></p>
-        <p><a href="#réseaux-sociaux">Réseaux sociaux</a></p>
-      </footer>
+      <div class="mb-3">
+        <form action="" name="formulaire" method="get">
+          <label for="exampleFormControlInput1" class="form-label"
+            ><span class="material-symbols-outlined">mail</span> Email</label
+          >
+          <input
+            type="email"
+            class="form-control"
+            name="exampleFormControlInput1"
+            placeholder="name@example.com"
+          />
+          <label for="exampleFormControlTextarea1" class="form-label"
+            ><span class="material-symbols-outlined">chat_paste_go</span>
+            Message</label
+          >
+          <textarea
+            class="form-control"
+            name="exampleFormControlTextarea1"
+            rows="3"
+          ></textarea>
+          <input type="submit" id="submit" />
+        </form>
+      </div>
 
-      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+      <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"
+      ></script>
     </main>
+
+    <footer class="bg-dark text-white text-center py-4">
+      <div class="container">
+        <p>&copy; 2025 Eco Eats / Tous droits réservés</p>
+      </div>
+    </footer>
   </body>
 </html>
