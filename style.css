@@ -6,7 +6,11 @@ body {
   margin: 0%;
   padding: 0%;
 }
-        
+
+.image-accueil {
+  width: 100%;
+}
+
 
 .material-symbols-outlined {
   vertical-align: middle;
@@ -74,6 +78,9 @@ header {
   box-shadow: #333 0px 0px 10px;
 }
 
+.space {
+  padding: 40px;
+}
 
 .bar {
   max-width: 1100px;
@@ -125,7 +132,6 @@ section {
 
 h2 {
   margin-bottom: 10px;
-  color: #4CAF50;
   text-align: center;
 }
 
@@ -162,7 +168,6 @@ form input[type="text"] {
 
 #submit {
   margin-top: 15px;
-  background-color: #4CAF50;
   color: white;
   padding: 10px 15px;
   border: none;
@@ -185,24 +190,42 @@ form input[type="text"] {
   text-decoration: none;
 }
 
-.s-a-propos, .commentcamarche {
+.s-a-propos,
+.commentcamarche {
   background-color: rgba(200, 200, 200, 0.2);
   padding: 30px;
   border-radius: 10px;
   margin-bottom: 40px;
 }
 
-.s-a-propos h2, .s-menu h2, .commentcamarche h2 {
+.s-a-propos h2,
+.s-menu h2,
+.commentcamarche h2 {
   color: #4CAF50;
   font-size: 2rem;
   margin-bottom: 20px;
-  text-align: center; 
-}
-
-.s-a-propos p, .s-menu p, .commentcamarche p {
-  color: #333; 
-  font-size: 1.1rem;
-  line-height: 1.6; 
   text-align: center;
 }
 
+.s-a-propos p,
+.s-menu p,
+.commentcamarche p {
+  color: #333;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.image-accueil {
+  background-color: #000000;
+  padding: 45px;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('images/fidelite.webp');
+  background-position: center;
+  background-size: cover;
+  color: #ffffff;
+  text-align: center;
+}
+
+.image-accueil h2 {
+  color: #ffffff;
+}
